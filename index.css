@@ -1,0 +1,45 @@
+marquee{
+   background-color: blueviolet;
+    margin: 20px;
+}
+h1{
+    color: chocolate;
+    font-family: cursive;
+    padding: 20px;
+}
+ol{
+    display: flex;
+    padding: 10px;
+    background-color: aquamarine;
+}
+li{
+    padding: 20px;
+    list-style: none;
+}
+li a{
+    text-decoration: none;
+    color: blue;
+    font-family: cursive;
+    font-style: italic;
+}
+.a{
+    margin-left: 400px;
+}
+img{
+    border-radius: 100%;
+    border-style: groove;
+    border-color: green;
+    padding: 50px;
+    margin: 20px;
+    -webkit-box-reflect: below;
+    animation-name: ani;
+    animation-duration: 2s;
+    position: relative;
+    animation-delay: 2s;
+    animation-iteration-count: infinite;
+}
+@keyframes ani {
+    from{
+        left: 500px;
+    }
+}
